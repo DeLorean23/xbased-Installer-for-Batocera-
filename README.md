@@ -1,1 +1,0 @@
-xbased Installer for Batocera
