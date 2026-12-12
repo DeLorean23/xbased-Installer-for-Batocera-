@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/DeLorean23/xbased-Installer-for-Batocera-/releases/latest"><b>⬇️ Download (Release v1)</b></a>
   &nbsp;|&nbsp;
-  <a href="#english">English ⬇️</a>
+  <a href="#-english">English ⬇️</a>
 </p>
 
 ---
